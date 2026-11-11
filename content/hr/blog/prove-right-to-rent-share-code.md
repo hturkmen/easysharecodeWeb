@@ -52,7 +52,7 @@ Make sure you have:
 
 ### Store It for Quick Access
 
-Once you have your code, don't just leave it in your email. Store it somewhere you can access instantly — even without internet. The [Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) saves your code to Apple Wallet so you can pull it up in seconds during viewings.
+Once you have your code, don't just leave it in your email. Store it somewhere you can access instantly — even without internet. The [Easy Share Code app](https://apps.apple.com/app/id6831312100) saves your code to Apple Wallet so you can pull it up in seconds during viewings.
 
 ## What Your Landlord Does with Your Code
 
@@ -138,7 +138,7 @@ If you're renting in England, the check is mandatory regardless of your national
 
 The rental market moves fast, especially in cities like London, Manchester, and Birmingham. Having your share code ready and accessible gives you an edge over other applicants who might need days to sort their paperwork.
 
-[Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) to store your right to rent code in Apple Wallet. It's free, works offline, and means you'll never lose a flat because you couldn't find your code.
+[Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) to store your right to rent code in Apple Wallet. It's free, works offline, and means you'll never lose a flat because you couldn't find your code.
 
 **Related reading:**
 - [What Is a UK Share Code?](/blog/what-is-uk-share-code/)

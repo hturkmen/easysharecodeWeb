@@ -52,7 +52,7 @@ Generate a new code immediately through gov.uk. The process takes about 5 minute
 
 ### If You Don't Have Internet Access
 
-This is where preparation pays off. If you'd stored your code in Apple Wallet using the [Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944), you'd have it available offline. But if your stored code has also expired, you'll need internet access to generate a fresh one.
+This is where preparation pays off. If you'd stored your code in Apple Wallet using the [Easy Share Code app](https://apps.apple.com/app/id6831312100), you'd have it available offline. But if your stored code has also expired, you'll need internet access to generate a fresh one.
 
 **For next time**: The app sends you [expiry reminders](/expiry-reminder/) so you can generate a new code before the old one lapses.
 
@@ -100,7 +100,7 @@ Possibly. Check when you generated it. If it's been more than 30 days (for work)
 
 An expired share code is a minor inconvenience, not a crisis. Generate a new one, store it properly, and set up reminders so it doesn't catch you off guard again.
 
-[Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) — free expiry reminders and Apple Wallet storage so you're always prepared.
+[Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) — free expiry reminders and Apple Wallet storage so you're always prepared.
 
 **Related reading:**
 - [What Is a UK Share Code?](/blog/what-is-uk-share-code/)

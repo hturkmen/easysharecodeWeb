@@ -62,7 +62,7 @@ Right to work share codes expire after just 30 days. This creates a timing chall
 
 Generate your code when you receive a job offer or when HR requests it. If the process takes longer than expected and your code expires, simply generate a new one and send it to HR.
 
-**Even better**: Use the [Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) to track your code's expiry date and get reminded before it lapses.
+**Even better**: Use the [Easy Share Code app](https://apps.apple.com/app/id6831312100) to track your code's expiry date and get reminded before it lapses.
 
 ## What Your Employer Sees
 
@@ -139,7 +139,7 @@ Understanding what your employer must do helps you support the process:
 
 In today's job market, opportunities can move fast. Having your right to work documentation ready means you can accept offers and start quickly without bureaucratic delays.
 
-[Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) to keep your share code in Apple Wallet with automatic expiry reminders. It's free and ensures you're always prepared for your next career move.
+[Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) to keep your share code in Apple Wallet with automatic expiry reminders. It's free and ensures you're always prepared for your next career move.
 
 **Related reading:**
 - [What Is a UK Share Code?](/blog/what-is-uk-share-code/)

@@ -65,7 +65,7 @@ Choose whether you need the code for proving your right to work or your right to
 
 **Step 4: Receive your code**
 
-Your 9-character share code will be displayed on screen and sent to your email address. Make a note of it immediately — and consider storing it somewhere accessible like [Apple Wallet using the Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) so you always have it to hand.
+Your 9-character share code will be displayed on screen and sent to your email address. Make a note of it immediately — and consider storing it somewhere accessible like [Apple Wallet using the Easy Share Code app](https://apps.apple.com/app/id6831312100) so you always have it to hand.
 
 ## Share Code Validity Periods
 
@@ -134,7 +134,7 @@ Your share code reflects your current immigration status. If your status has cha
 
 ### "I need my code but I'm offline"
 
-This is a common frustration, especially at airports or in offices with poor mobile signal. The gov.uk service requires internet access to generate codes. The solution is to store your code in advance using an app that works offline — like [Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944), which saves your code to Apple Wallet for instant access without internet.
+This is a common frustration, especially at airports or in offices with poor mobile signal. The gov.uk service requires internet access to generate codes. The solution is to store your code in advance using an app that works offline — like [Easy Share Code UK](https://apps.apple.com/app/id6831312100), which saves your code to Apple Wallet for instant access without internet.
 
 ## Share Codes vs Physical Documents
 
@@ -179,4 +179,4 @@ Simply generate a new one. There's no limit to how many codes you can generate. 
 4. **Keep your documents updated** — ensure your identity documents match your Home Office records
 5. **Have a backup plan** — store your code in Apple Wallet so you can access it offline
 
-Managing share codes doesn't have to be stressful. With the right tools and a bit of preparation, you can always have your code ready when you need it. [Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) to store your codes in Apple Wallet and get expiry reminders — it's free and takes less than a minute to set up.
+Managing share codes doesn't have to be stressful. With the right tools and a bit of preparation, you can always have your code ready when you need it. [Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) to store your codes in Apple Wallet and get expiry reminders — it's free and takes less than a minute to set up.

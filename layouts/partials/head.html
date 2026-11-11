@@ -95,7 +95,8 @@
     "ratingValue": "4.8",
     "ratingCount": "50"
   },
-  "url": "https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944"
+  {{/* old: "url": "https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944" */}}
+  "url": {{ .Site.Params.appStoreURL | jsonify }}
 }
 </script>
 {{ else if and .IsPage (eq .Section "blog") }}

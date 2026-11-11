@@ -25,4 +25,4 @@ Easy Share Code is a free iOS app that helps UK eVisa holders store, manage, and
 
 ## Links
 - Website: https://www.easysharecode.com
-- App Store: https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944
+- App Store: https://apps.apple.com/app/id6831312100
