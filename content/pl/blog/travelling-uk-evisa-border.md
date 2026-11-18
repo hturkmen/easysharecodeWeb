@@ -74,7 +74,7 @@ Travel between the UK and Ireland doesn't have routine immigration checks, but c
 
 1. **Check your eVisa status** — log into your UKVI account and confirm everything looks correct
 2. **Generate a fresh share code** — even if you don't expect to need it, it's good insurance
-3. **Store it in Apple Wallet** — [download the Easy Share Code app](https://apps.apple.com/app/id6831312100) and save your code for offline access
+3. **Store it in Apple Wallet** — [download the Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) and save your code for offline access
 4. **Check your passport validity** — ensure it won't expire during your trip
 5. **Screenshot your status page** — as an additional backup (though not officially accepted for verification)
 
@@ -133,7 +133,7 @@ However, some countries may ask about your UK immigration status as part of thei
 
 Travelling with an eVisa is straightforward for most people. The automated systems handle verification seamlessly in the vast majority of cases. But having your share code stored offline in Apple Wallet provides peace of mind and a backup for the rare occasions when things don't go smoothly.
 
-[Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) before your next trip — it's free and takes less than a minute to set up.
+[Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) before your next trip — it's free and takes less than a minute to set up.
 
 **Related reading:**
 - [eVisa UK: Everything You Need to Know](/blog/evisa-uk-digital-immigration-status/)

@@ -90,3 +90,6 @@ error_404_title: "Pagina niet gevonden"
 error_404_message: "De pagina die u zoekt bestaat niet of is verplaatst."
 error_404_home: "Ga naar de homepagina"
 error_404_download: "Download de app"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

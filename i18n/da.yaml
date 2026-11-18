@@ -90,3 +90,6 @@ error_404_title: "Siden blev ikke fundet"
 error_404_message: "Siden du leder efter findes ikke eller er blevet flyttet."
 error_404_home: "Gå til forsiden"
 error_404_download: "Download appen"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

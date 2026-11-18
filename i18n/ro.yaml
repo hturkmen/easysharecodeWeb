@@ -90,3 +90,6 @@ error_404_title: "Pagina nu a fost găsită"
 error_404_message: "Pagina pe care o căutați nu există sau a fost mutată."
 error_404_home: "Mergi la pagina principală"
 error_404_download: "Descarcă aplicația"
+
+# Sister app
+sister_app_text: "De la noi, și: ShareCodeStatus, codurile tale share din UK pe iPhone."

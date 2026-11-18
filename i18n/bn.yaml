@@ -90,3 +90,6 @@ error_404_title: "পৃষ্ঠা পাওয়া যায়নি"
 error_404_message: "আপনি যে পৃষ্ঠাটি খুঁজছেন তা বিদ্যমান নেই বা সরানো হয়েছে।"
 error_404_home: "হোম পেজে যান"
 error_404_download: "অ্যাপ ডাউনলোড করুন"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

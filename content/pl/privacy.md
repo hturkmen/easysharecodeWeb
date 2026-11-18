@@ -99,7 +99,7 @@ If you have any questions about this Privacy Policy, please contact us:
 
 - **Email:** privacy@easysharecode.com
 - **Website:** [https://www.easysharecode.com](https://www.easysharecode.com)
-- **App Store:** [Download on iOS](https://apps.apple.com/app/id6831312100)
+- **App Store:** [Download on iOS](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944)
 - **Play Store:** [Download on Android](https://play.google.com/store/apps/details?id=com.easysharecode.app)
 
 ---

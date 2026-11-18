@@ -90,3 +90,6 @@ error_404_title: "صفحہ نہیں ملا"
 error_404_message: "آپ جو صفحہ تلاش کر رہے ہیں وہ موجود نہیں یا منتقل کر دیا گیا ہے۔"
 error_404_home: "ہوم پیج پر جائیں"
 error_404_download: "ایپ ڈاؤن لوڈ کریں"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

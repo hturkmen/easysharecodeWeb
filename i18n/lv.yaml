@@ -90,3 +90,6 @@ error_404_title: "Lapa nav atrasta"
 error_404_message: "Lapa, kuru meklējat, neeksistē vai ir pārvietota."
 error_404_home: "Doties uz sākumlapu"
 error_404_download: "Lejupielādēt lietotni"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

@@ -90,3 +90,6 @@ error_404_title: "Сторінку не знайдено"
 error_404_message: "Сторінка, яку ви шукаєте, не існує або була переміщена."
 error_404_home: "На головну"
 error_404_download: "Завантажити додаток"
+
+# Sister app
+sister_app_text: "Також від нас: ShareCodeStatus, ваші UK share code на iPhone."

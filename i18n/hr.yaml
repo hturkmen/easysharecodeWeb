@@ -90,3 +90,6 @@ error_404_title: "Stranica nije pronađena"
 error_404_message: "Stranica koju tražite ne postoji ili je premještena."
 error_404_home: "Idi na početnu stranicu"
 error_404_download: "Preuzmite aplikaciju"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

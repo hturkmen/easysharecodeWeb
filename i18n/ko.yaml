@@ -90,3 +90,6 @@ error_404_title: "페이지를 찾을 수 없습니다"
 error_404_message: "찾으시는 페이지가 존재하지 않거나 이동되었습니다."
 error_404_home: "홈페이지로 이동"
 error_404_download: "앱 다운로드"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

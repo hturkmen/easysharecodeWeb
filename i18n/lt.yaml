@@ -90,3 +90,6 @@ error_404_title: "Puslapis nerastas"
 error_404_message: "Puslapis, kurio ieškote, neegzistuoja arba buvo perkeltas."
 error_404_home: "Eiti į pagrindinį puslapį"
 error_404_download: "Atsisiųsti programėlę"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

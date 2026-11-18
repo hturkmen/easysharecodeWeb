@@ -90,3 +90,6 @@ error_404_title: "Sayfa Bulunamadı"
 error_404_message: "Aradığınız sayfa mevcut değil veya taşınmış."
 error_404_home: "Ana Sayfaya Git"
 error_404_download: "Uygulamayı İndir"
+
+# Sister app
+sister_app_text: "Bizden bir uygulama daha: ShareCodeStatus, UK share code'larınız iPhone'da."

@@ -90,3 +90,6 @@ error_404_title: "Stránka nenalezena"
 error_404_message: "Stránka, kterou hledáte, neexistuje nebo byla přesunuta."
 error_404_home: "Přejít na domovskou stránku"
 error_404_download: "Stáhnout aplikaci"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

@@ -99,7 +99,7 @@ From your UKVI account, you can generate [share codes](/blog/what-is-uk-share-co
 
 This is the most common worry. If you're at a border, in a landlord's office, or at a job interview without internet, you can't access gov.uk to prove your status.
 
-**Solution**: Store your share code in Apple Wallet using the [Easy Share Code app](https://apps.apple.com/app/id6831312100). It works completely offline and gives you instant access to your code.
+**Solution**: Store your share code in Apple Wallet using the [Easy Share Code app](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944). It works completely offline and gives you instant access to your code.
 
 ### "What if the Home Office system goes down?"
 
@@ -151,7 +151,7 @@ The transition can feel daunting, especially if you're used to having a physical
 
 1. **Access your eVisa**: Sign in at [gov.uk/view-prove-immigration-status](https://www.gov.uk/view-prove-immigration-status)
 2. **Generate a share code**: Get one ready for your next employer or landlord check
-3. **Store it offline**: [Download Easy Share Code UK](https://apps.apple.com/app/id6831312100) and save your code to Apple Wallet
+3. **Store it offline**: [Download Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) and save your code to Apple Wallet
 4. **Set up reminders**: Never be caught with an expired code again
 
 Your immigration status is secure in the Home Office system. The eVisa simply gives you a modern, convenient way to access and prove it.

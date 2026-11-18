@@ -90,3 +90,6 @@ error_404_title: "Page non trouvée"
 error_404_message: "La page que vous recherchez n'existe pas ou a été déplacée."
 error_404_home: "Aller à l'accueil"
 error_404_download: "Télécharger l'application"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."

@@ -1,6 +1,6 @@
 # Easy Share Code UK - Website
 
-Official website for the [Easy Share Code UK](https://apps.apple.com/app/id6831312100) iOS app.
+Official website for the [Easy Share Code UK](https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944) iOS app.
 
 **Live:** [www.EasyShareCode.com](https://www.easysharecode.com)
 

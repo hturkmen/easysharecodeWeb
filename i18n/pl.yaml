@@ -90,3 +90,6 @@ error_404_title: "Strona nie znaleziona"
 error_404_message: "Strona, której szukasz, nie istnieje lub została przeniesiona."
 error_404_home: "Przejdź do strony głównej"
 error_404_download: "Pobierz aplikację"
+
+# Sister app
+sister_app_text: "Od nas także: ShareCodeStatus, Twoje kody share z UK na iPhonie."

@@ -90,3 +90,6 @@ error_404_title: "Η σελίδα δεν βρέθηκε"
 error_404_message: "Η σελίδα που αναζητάτε δεν υπάρχει ή έχει μετακινηθεί."
 error_404_home: "Μετάβαση στην αρχική"
 error_404_download: "Λήψη εφαρμογής"
+
+# Sister app
+sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."
