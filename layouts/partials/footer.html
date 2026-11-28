@@ -1,9 +1,13 @@
-{{/* Footer - Site footer with brand info, quick links, and download */}}
+{{/* Footer - Site footer with brand info, quick links, ShareCodeStatus tools, and download */}}
+{{- $lang := .Site.Language.Lang -}}
+{{- $langMap := dict "tr" "tr/" "pl" "pl/" "ro" "ro/" "uk" "uk/" "hi" "hi/" "ur" "ur/" "bn" "bn/" "ar" "ar/" "pt" "pt/" "es" "es/" "it" "it/" "fr" "fr/" "bg" "bg/" "lt" "lt/" "zh" "zh-hans/" -}}
+{{- $sisterBase := .Site.Params.sisterSiteURL | default "https://sharecodestatus.com/" -}}
+{{- $sisterUrl := printf "%s%s" $sisterBase (index $langMap $lang | default "") -}}
 <footer class="bg-gray-900 text-gray-300" role="contentinfo">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
 
-    {{/* Footer Grid - 3 columns on desktop, stacked on mobile */}}
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
+    {{/* Footer Grid - 4 columns on desktop, stacked on mobile */}}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
 
       {{/* Column 1: Brand Info */}}
       <div>
@@ -52,7 +56,43 @@
         </nav>
       </div>
 
-      {{/* Column 3: Download */}}
+      {{/* Column 3: ShareCodeStatus Guides & Free Tools */}}
+      <div>
+        <h3 class="text-sm font-semibold text-white uppercase tracking-wider">
+          {{ if eq $lang "tr" }}Ücretsiz Share Code Araçları{{ else }}UK Share Code Tools{{ end }}
+        </h3>
+        <nav class="mt-4" aria-label="ShareCodeStatus resources">
+          <ul class="space-y-3" role="list">
+            <li>
+              <a href="{{ $sisterUrl }}" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-white transition-colors">
+                ShareCodeStatus (iOS &amp; Android)
+              </a>
+            </li>
+            <li>
+              <a href="https://sharecodestatus.com/tools/share-code-helper/" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-white transition-colors">
+                {{ if eq $lang "tr" }}Share Code 90 Gün Hesaplayıcı{{ else }}Share Code 90-Day Helper{{ end }}
+              </a>
+            </li>
+            <li>
+              <a href="https://sharecodestatus.com/tools/uk-absence-estimator/" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-white transition-colors">
+                {{ if eq $lang "tr" }}ILR Yurt Dışı Gün Hesaplayıcı{{ else }}UK ILR Absence Estimator{{ end }}
+              </a>
+            </li>
+            <li>
+              <a href="https://sharecodestatus.com/right-to-work-share-code/" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-white transition-colors">
+                {{ if eq $lang "tr" }}Çalışma Hakkı Share Code Rehberi{{ else }}Right to Work Share Code Guide{{ end }}
+              </a>
+            </li>
+            <li>
+              <a href="https://sharecodestatus.com/gov-uk-links/" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-white transition-colors">
+                {{ if eq $lang "tr" }}Resmi GOV.UK Share Code Linkleri{{ else }}Official GOV.UK Share Code Links{{ end }}
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      {{/* Column 4: Download */}}
       <div>
         <h3 class="text-sm font-semibold text-white uppercase tracking-wider">
           {{ i18n "nav_download" }}

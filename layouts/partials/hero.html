@@ -45,9 +45,13 @@
           </a>
         </div>
 
-        {{/* Sister app: ShareCodeStatus, our other iOS app */}}
+        {{/* Sister app: ShareCodeStatus (iOS, Android & free browser tools) */}}
+        {{- $lang := .Site.Language.Lang -}}
+        {{- $langMap := dict "tr" "tr/" "pl" "pl/" "ro" "ro/" "uk" "uk/" "hi" "hi/" "ur" "ur/" "bn" "bn/" "ar" "ar/" "pt" "pt/" "es" "es/" "it" "it/" "fr" "fr/" "bg" "bg/" "lt" "lt/" "zh" "zh-hans/" -}}
+        {{- $sisterBase := .Site.Params.sisterSiteURL | default "https://sharecodestatus.com/" -}}
+        {{- $sisterUrl := printf "%s%s" $sisterBase (index $langMap $lang | default "") -}}
         <p class="mt-3 text-sm text-gray-600">
-          <a href="{{ .Site.Params.sisterAppURL }}" target="_blank" rel="noopener noreferrer" class="underline hover:text-gray-900">{{ i18n "sister_app_text" }}</a>
+          <a href="{{ $sisterUrl }}" target="_blank" rel="noopener" class="underline hover:text-gray-900">{{ i18n "sister_app_text" }}</a>
         </p>
 
         {{/* Trust indicators */}}
