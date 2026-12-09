@@ -12,21 +12,10 @@
       {{ i18n "cta_subtitle" }}
     </p>
 
-    {{/* App Store Badge */}}
+    {{/* Two versions, equal weight: Easy Share Code UK (free) and ShareCodeStatus (Pro) */}}
     <div class="mt-8">
-      <a href="{{ .Site.Params.appStoreURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "hero_cta" }}">
-        <img src="/images/app-store-badge.svg" alt="{{ i18n "hero_cta" }}" class="h-14 inline-block hover:opacity-80 transition-opacity" width="200" height="60" loading="lazy">
-      </a>
+      {{ partial "app-choice.html" (dict "ctx" . "dark" true) }}
     </div>
-
-    {{/* Sister app: ShareCodeStatus (iOS, Android & free browser tools) */}}
-    {{- $lang := .Site.Language.Lang -}}
-    {{- $langMap := dict "tr" "tr/" "pl" "pl/" "ro" "ro/" "uk" "uk/" "hi" "hi/" "ur" "ur/" "bn" "bn/" "ar" "ar/" "pt" "pt/" "es" "es/" "it" "it/" "fr" "fr/" "bg" "bg/" "lt" "lt/" "zh" "zh-hans/" -}}
-    {{- $sisterBase := .Site.Params.sisterSiteURL | default "https://sharecodestatus.com/" -}}
-    {{- $sisterUrl := printf "%s%s" $sisterBase (index $langMap $lang | default "") -}}
-    <p class="mt-4 text-blue-100">
-      <a href="{{ $sisterUrl }}" target="_blank" rel="noopener" class="underline hover:text-white">{{ i18n "sister_app_text" }}</a>
-    </p>
 
   </div>
 </section>

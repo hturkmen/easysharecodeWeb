@@ -93,3 +93,8 @@ error_404_download: "Скачать приложение"
 
 # Sister app
 sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."
+
+# App choice: Easy Share Code UK (free) and ShareCodeStatus (Pro)
+version_free_label: "Бесплатно"
+version_free_text: "Сохраните share code и добавьте его в Apple Wallet."
+version_pro_text: "Версия Pro: все ваши share codes, отсчёт оставшихся дней и карты Apple Wallet."
