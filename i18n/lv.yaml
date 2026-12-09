@@ -93,3 +93,8 @@ error_404_download: "Lejupielādēt lietotni"
 
 # Sister app
 sister_app_text: "Also from us: ShareCodeStatus, your UK share codes on iPhone."
+
+# App choice: Easy Share Code UK (free) and ShareCodeStatus (Pro)
+version_free_label: "Bez maksas"
+version_free_text: "Saglabājiet savu share code un pievienojiet to Apple Wallet."
+version_pro_text: "Pro versija: visi jūsu share kodi, atlikušo dienu uzskaite un Apple Wallet kartes."

@@ -1,0 +1,34 @@
+{{/* App choice: Easy Share Code UK (free) and ShareCodeStatus (Pro), shown side by side with equal weight.
+     Call with (dict "ctx" . "dark" true|false). */}}
+{{- $ctx := .ctx -}}
+{{- $dark := .dark -}}
+{{- $lang := $ctx.Site.Language.Lang -}}
+{{- $langMap := dict "tr" "tr/" "pl" "pl/" "ro" "ro/" "uk" "uk/" "hi" "hi/" "ur" "ur/" "bn" "bn/" "ar" "ar/" "pt" "pt/" "es" "es/" "it" "it/" "fr" "fr/" "bg" "bg/" "lt" "lt/" "zh" "zh-hans/" -}}
+{{- $sisterBase := $ctx.Site.Params.sisterSiteURL | default "https://sharecodestatus.com/" -}}
+{{- $sisterUrl := printf "%s%s" $sisterBase (index $langMap $lang | default "") -}}
+{{- $proStore := $ctx.Site.Params.sisterAppURL | default "https://apps.apple.com/app/id6831312100" -}}
+{{- $card := cond $dark "bg-white/10 ring-1 ring-white/25" "bg-white ring-1 ring-gray-200 shadow-sm" -}}
+{{- $name := cond $dark "text-white" "text-gray-900" -}}
+{{- $sub := cond $dark "text-blue-100" "text-gray-600" -}}
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl {{ if $dark }}mx-auto{{ else }}mx-auto lg:mx-0{{ end }} text-left">
+  <div class="rounded-2xl p-5 flex flex-col {{ $card }}">
+    <div class="flex items-center gap-2">
+      <span class="font-semibold {{ $name }}">Easy Share Code UK</span>
+      <span class="text-xs font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-green-100 text-green-800">{{ i18n "version_free_label" }}</span>
+    </div>
+    <p class="mt-2 text-sm flex-1 {{ $sub }}">{{ i18n "version_free_text" }}</p>
+    <a href="{{ $ctx.Site.Params.appStoreURL }}" target="_blank" rel="noopener noreferrer" aria-label="Easy Share Code UK – {{ i18n "hero_cta" }}" class="mt-4 inline-block self-start transform hover:scale-105 transition-transform duration-200">
+      <img src="/images/app-store-badge.svg" alt="Easy Share Code UK – {{ i18n "hero_cta" }}" class="h-12" width="180" height="54" loading="eager">
+    </a>
+  </div>
+  <div class="rounded-2xl p-5 flex flex-col {{ $card }}">
+    <div class="flex items-center gap-2">
+      <span class="font-semibold {{ $name }}">ShareCodeStatus</span>
+      <span class="text-xs font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">Pro</span>
+    </div>
+    <p class="mt-2 text-sm flex-1 {{ $sub }}">{{ i18n "version_pro_text" }} <a href="{{ $sisterUrl }}" target="_blank" rel="noopener" class="underline whitespace-nowrap">sharecodestatus.com</a></p>
+    <a href="{{ $proStore }}" target="_blank" rel="noopener noreferrer" aria-label="ShareCodeStatus – {{ i18n "hero_cta" }}" class="mt-4 inline-block self-start transform hover:scale-105 transition-transform duration-200">
+      <img src="/images/app-store-badge.svg" alt="ShareCodeStatus – {{ i18n "hero_cta" }}" class="h-12" width="180" height="54" loading="eager">
+    </a>
+  </div>
+</div>

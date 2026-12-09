@@ -97,10 +97,19 @@
         <h3 class="text-sm font-semibold text-white uppercase tracking-wider">
           {{ i18n "nav_download" }}
         </h3>
-        <div class="mt-4">
-          <a href="{{ .Site.Params.appStoreURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "hero_cta" }}">
-            <img src="/images/app-store-badge.svg" alt="{{ i18n "hero_cta" }}" class="h-12 hover:opacity-80 transition-opacity" width="170" height="50" loading="lazy">
-          </a>
+        <div class="mt-4 space-y-4">
+          <div>
+            <p class="text-sm text-gray-300 mb-2">Easy Share Code UK · {{ i18n "version_free_label" }}</p>
+            <a href="{{ .Site.Params.appStoreURL }}" target="_blank" rel="noopener noreferrer" aria-label="Easy Share Code UK – {{ i18n "hero_cta" }}">
+              <img src="/images/app-store-badge.svg" alt="Easy Share Code UK – {{ i18n "hero_cta" }}" class="h-12 hover:opacity-80 transition-opacity" width="170" height="50" loading="lazy">
+            </a>
+          </div>
+          <div>
+            <p class="text-sm text-gray-300 mb-2">ShareCodeStatus · Pro</p>
+            <a href="{{ .Site.Params.sisterAppURL | default "https://apps.apple.com/app/id6831312100" }}" target="_blank" rel="noopener noreferrer" aria-label="ShareCodeStatus – {{ i18n "hero_cta" }}">
+              <img src="/images/app-store-badge.svg" alt="ShareCodeStatus – {{ i18n "hero_cta" }}" class="h-12 hover:opacity-80 transition-opacity" width="170" height="50" loading="lazy">
+            </a>
+          </div>
         </div>
       </div>
 
