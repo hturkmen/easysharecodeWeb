@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <!-- Badge background -->
+  <rect width="200" height="60" rx="10" fill="#000000"/>
+  <rect x="1" y="1" width="198" height="58" rx="9" stroke="#A6A6A6" stroke-width="1"/>
+  <!-- Google Play triangle icon -->
+  <path d="M24.2 15.8c-.4.4-.7 1.1-.7 2v24.4c0 .9.3 1.6.7 2l.1.1 13.7-13.7v-.3L24.3 15.7l-.1.1z" fill="#00D2FF"/>
+  <path d="M42.6 35.1L38 30.5v-.3l4.6-4.6.1.1 5.4 3.1c1.6.9 1.6 2.3 0 3.2l-5.4 3.1-.1 0z" fill="#FFD500"/>
+  <path d="M42.7 35.1L38 30.3 24.2 44.2c.5.5 1.4.6 2.4.1l16.1-9.2z" fill="#FF3A44"/>
+  <path d="M42.7 25.6L26.6 16.4c-1-.5-1.9-.4-2.4.1L38 30.3l4.7-4.7z" fill="#00F076"/>
+  <!-- "GET IT ON" text -->
+  <text x="58" y="22" font-family="SF Pro Display, -apple-system, Helvetica, Arial, sans-serif" font-size="9" fill="white" letter-spacing="0.8">GET IT ON</text>
+  <!-- "Google Play" text -->
+  <text x="58" y="42" font-family="SF Pro Display, -apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="white">Google Play</text>
+</svg>

@@ -137,6 +137,7 @@ defaultContentLanguageInSubdir = false
   appStoreURL = "https://apps.apple.com/gb/app/easy-share-code-uk/id6744980944"
   # Sister app: ShareCodeStatus, shown next to the main app
   sisterAppURL = "https://apps.apple.com/app/id6831312100"
+  sisterAndroidURL = "https://play.google.com/store/apps/details?id=com.halilturkmen.sharecodestatus"
   sisterSiteURL = "https://sharecodestatus.com/"
   description = "Manage your UK Home Office share codes securely"
   author = "Easy Share Code"

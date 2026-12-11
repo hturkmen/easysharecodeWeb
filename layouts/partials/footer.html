@@ -106,9 +106,14 @@
           </div>
           <div>
             <p class="text-sm text-gray-300 mb-2">ShareCodeStatus · Pro</p>
-            <a href="{{ .Site.Params.sisterAppURL | default "https://apps.apple.com/app/id6831312100" }}" target="_blank" rel="noopener noreferrer" aria-label="ShareCodeStatus – {{ i18n "hero_cta" }}">
-              <img src="/images/app-store-badge.svg" alt="ShareCodeStatus – {{ i18n "hero_cta" }}" class="h-12 hover:opacity-80 transition-opacity" width="170" height="50" loading="lazy">
-            </a>
+            <div class="flex flex-wrap gap-2">
+              <a href="{{ .Site.Params.sisterAppURL | default "https://apps.apple.com/app/id6831312100" }}" target="_blank" rel="noopener noreferrer" aria-label="ShareCodeStatus – {{ i18n "hero_cta" }}">
+                <img src="/images/app-store-badge.svg" alt="ShareCodeStatus – {{ i18n "hero_cta" }}" class="h-11 hover:opacity-80 transition-opacity" width="147" height="44" loading="lazy">
+              </a>
+              <a href="{{ .Site.Params.sisterAndroidURL | default "https://play.google.com/store/apps/details?id=com.halilturkmen.sharecodestatus" }}" target="_blank" rel="noopener noreferrer" aria-label="ShareCodeStatus – Google Play">
+                <img src="/images/google-play-badge.svg" alt="ShareCodeStatus – Get it on Google Play" class="h-11 hover:opacity-80 transition-opacity" width="147" height="44" loading="lazy">
+              </a>
+            </div>
           </div>
         </div>
       </div>
